@@ -35,7 +35,7 @@ Ouvrez ensuite le dossier dans votre éditeur (par exemple VS Code) et lancez `i
 ## 4. Structure du projet
 
 ```
-NOM-DU-DEPOT/
+the_new_isen/
 ├── index.html        # Page d'accueil
 ├── pages/            # Autres pages du site
 ├── css/              # Feuilles de style
@@ -44,7 +44,7 @@ NOM-DU-DEPOT/
 └── README.md         # Ce fichier
 ```
 
-*(Adaptez cette arborescence à votre projet réel.)*
+
 
 ## 5. Méthode de travail au quotidien
 
