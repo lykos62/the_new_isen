@@ -39,6 +39,7 @@ TECHNIQUES A UTILISER:
 • Formulaires : Champs adaptés et labels associés
 
 <-----------------------Dépendances utilisés-------------------->
+Installer bootstrap : https://getbootstrap.com/docs/6.0/getting-started/install/
 NAV-OVERFLOW : https://getbootstrap.com/docs/6.0/components/nav-overflow/
 
 
