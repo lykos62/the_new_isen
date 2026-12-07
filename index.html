@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campus ISEN de Nantes à Carquefou : école d'ingénieurs, formations post-bac, vie étudiante et portes ouvertes.">
+    <title>Isen Nantes - école d'ingénieur</title>
+    <link rel="icon" href="images/logo-isen.png" type="image/x-icon">
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+    <!-- Feuille de style personnalisée (chargée après Bootstrap pour pouvoir le surcharger) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+    <!-- ============ EN-TÊTE + NAVIGATION ============ -->
+    <header class="entete">
+        <div class="container entete__interieur">
+            <a class="entete__logo" href="index.html">
+                <img src="images/logo-isen.png" alt="ISEN Ouest" height="44">
+            </a>
+
+            <nav class="entete__nav" aria-label="Navigation principale">
+                <div class="nav-overflow" data-bs-toggle="nav-overflow">
+                    <ul class="nav nav-pills">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/formations.html">Formations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/vie-etudiante.html">Vie étudiante</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/entreprises.html">Entreprises</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu">
+
+        <!-- ============ HERO ============ -->
+        <section class="hero" aria-labelledby="titre-hero">
+            <div class="container hero__grille">
+                <div class="hero__texte">
+                    <h1 id="titre-hero" class="titredusite">ISEN Nantes</h1>
+                    <p class="hero__accroche">Un campus de 9 hectares arboré à Carquefou, pour devenir ingénieur à deux pas de Nantes et de l'océan.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-isen" href="pages/formations.html">Voir les formations</a>
+                        <a class="btn btn-contour" href="#evenements">Prochaines portes ouvertes</a>
+                    </div>
+                </div>
+                <figure class="hero__image">
+                    <img src="src à compléter" alt="Vue du campus de l'ISEN à Nantes" width="1760" height="1144">  <!-- Source image a compléter-->
+                </figure>
+            </div>
+        </section>
+
+        <!-- ============ CHIFFRES CLÉS (CSS Grid) ============ -->
+        <section class="chiffres" aria-labelledby="titre-chiffres">
+            <div class="container">
+                <h2 id="titre-chiffres" class="chiffres__titre">Après l'ISEN : ce que disent les diplômés</h2>
+                <ul class="chiffres__liste">
+                    <li><strong>93 %</strong> <span>embauchés 2 mois après la fin de leurs études</span></li>
+                    <li><strong>91 %</strong> <span>travaillent en région, hors Île-de-France</span></li>
+                    <li><strong>40 000 €</strong> <span>de salaire brut annuel un an après la sortie</span></li>
+                    <li><strong>9/10</strong> <span>recommanderaient l'ISEN à un ami ou à un recruteur</span></li>
+                </ul>
+                <p class="chiffres__source">Enquête de la Conférence des Grandes Écoles, promotion 2025, cinq mois après la diplomation.</p>
+            </div>
+        </section>
+
+        <!-- ============ LE CAMPUS (grille Bootstrap + list-group) ============ -->
+        <section id="campus" class="section" aria-labelledby="titre-campus">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5">
+                        <img class="image-campus" src="src à compléter" alt="Bâtiments et espaces verts du campus de Nantes" loading="lazy">  <!-- Source image a compléter-->
+                    </div>
+                    <div class="col-lg-7">
+                        <h2 id="titre-campus" class="titrepage">Un campus pensé pour étudier et respirer</h2>
+                        <p>Inauguré en 2021, le campus de Nantes réunit des infrastructures modernes conçues dans un souci de durabilité, au milieu d'un parc arboré.</p>
+                        <ul class="list-group equipements">
+                            <li class="list-group-item">Amphithéâtre connecté et laboratoires spécialisés</li>
+                            <li class="list-group-item">Espaces collaboratifs pour les projets en équipe</li>
+                            <li class="list-group-item">Gymnase, terrain extérieur, city stade et espace de street workout</li>
+                            <li class="list-group-item">Restaurant universitaire sur le campus</li>
+                            <li class="list-group-item">Résidences partenaires à proximité, dont 40 chambres réservées</li>
+                        </ul>
+                        <address class="adresse">
+                            ISEN Campus Nantes<br>
+                            33Q Avenue du Champ de Manoeuvres<br>
+                            44470 Carquefou
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FORMATIONS (cards Bootstrap) ============ -->
+        <section id="formations" class="section section--alt" aria-labelledby="titre-formations">
+            <div class="container">
+                <h2 id="titre-formations" class="titrepage">Quatre cycles post-bac à Nantes</h2>
+                <p class="section__intro">Après le bac, on choisit un cycle, puis on se spécialise vers un domaine professionnel.</p>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+                    <div class="col">
+                        <article class="card carte-formation h-100">
+                            <div class="card-body">
+                                <span class="badge badge-isen">Post-bac</span>
+                                <h3 class="card-title">Cycle Numérique</h3>
+                                <p class="card-text">Informatique, réseaux, données et intelligence artificielle. Aussi proposé à Brest, Paris, Rennes et Caen.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="https://isen-ouest.fr/formations/cycle-numerique/">Fiche de la formation</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card carte-formation h-100">
+                            <div class="card-body">
+                                <span class="badge badge-isen">Post-bac</span>
+                                <h3 class="card-title">Cycle Généraliste</h3>
+                                <p class="card-text">Sciences et mécanique pour garder toutes les portes ouvertes avant de choisir sa spécialité.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="https://isen-ouest.fr/formations/cycle-generaliste-sciences-mecanique/">Fiche de la formation</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card carte-formation h-100">
+                            <div class="card-body">
+                                <span class="badge badge-isen">Post-bac</span>
+                                <h3 class="card-title">Cycle Business</h3>
+                                <p class="card-text">Un parcours qui associe technologies et gestion de projets et d'affaires.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="https://isen-ouest.fr/formations/cycle-business/">Fiche de la formation</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card carte-formation h-100">
+                            <div class="card-body">
+                                <span class="badge badge-isen">Post-bac</span>
+                                <h3 class="card-title">Cycle SVT</h3>
+                                <p class="card-text">Biologie, santé et environnement pour aborder les technologies du vivant.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="https://isen-ouest.fr/formations/cycle-svt-bio-sante-environnement/">Fiche de la formation</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <p class="section__suite">
+                    <a class="btn btn-isen" href="pages/formations.html">Toutes les formations de Nantes</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ============ ÉVÉNEMENTS (Flexbox) ============ -->
+        <section id="evenements" class="section" aria-labelledby="titre-evenements">
+            <div class="container">
+                <h2 id="titre-evenements" class="titrepage">Venir voir le campus</h2>
+
+                <ul class="evenements">
+                    <li class="evenement">
+                        <time class="evenement__date" datetime="2026-12-15"><span>15</span> déc.</time>
+                        <div class="evenement__texte">
+                            <span class="badge badge-isen">Journée d'immersion</span>
+                            <h3><a href="https://isen-ouest.fr/evenements/journee-immersion-1-isen-nantes-26-27/">Journée d'immersion #1</a></h3>
+                            <p>Mardi 15 décembre 2026, 9 h 00, campus de Nantes</p>
+                        </div>
+                        <img class="evenement__image" src="src à compléter" alt="Étudiants lors d'une journée d'immersion" loading="lazy">  <!-- Source image a compléter-->
+                    </li>
+                    <li class="evenement">
+                        <time class="evenement__date" datetime="2027-01-23"><span>23</span> janv.</time>
+                        <div class="evenement__texte">
+                            <span class="badge badge-isen">Portes ouvertes</span>
+                            <h3><a href="https://isen-ouest.fr/evenements/journee-portes-ouvertes-2-isen-nantes-26-27/">Journée portes ouvertes #2</a></h3>
+                            <p>Samedi 23 janvier 2027, 9 h 00, campus de Nantes</p>
+                        </div>
+                        <img class="evenement__image" src="src à compléter" alt="Campus de Nantes pendant les portes ouvertes" loading="lazy">  <!-- Source image a compléter-->
+                    </li>
+                    <li class="evenement">
+                        <time class="evenement__date" datetime="2027-02-13"><span>13</span> févr.</time>
+                        <div class="evenement__texte">
+                            <span class="badge badge-isen">Portes ouvertes</span>
+                            <h3><a href="https://isen-ouest.fr/evenements/journee-portes-ouvertes-3-isen-nantes-26-27/">Journée portes ouvertes #3</a></h3>
+                            <p>Samedi 13 février 2027, 9 h 00, campus de Nantes</p>
+                        </div>
+                        <img class="evenement__image" src="src à compléter" alt="Allée du campus de Nantes" loading="lazy">  <!-- Source image a compléter-->
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============ VIE ÉTUDIANTE ============ -->
+        <section class="vie" aria-labelledby="titre-vie">
+            <div class="container vie__grille">
+                <img class="vie__image" src="src à compléter" alt="Étudiants du BDE de l'ISEN Nantes" loading="lazy">  <!-- Source image a compléter-->
+                <div class="vie__texte">
+                    <h2 id="titre-vie">Une vingtaine de clubs et d'associations</h2>
+                    <p>Musique, sport, mécanique, jeux : chacun trouve sa place pour participer aux projets qui font vivre le campus.</p>
+                    <a class="btn btn-clair" href="pages/vie-etudiante.html">Découvrir la vie étudiante</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer class="pied">
+        <div class="container pied__grille">
+            <div>
+                <img src="src à compléter" alt="Logo ISEN Ouest en blanc" height="40">  <!-- Source image a compléter-->
+                <address>
+                    33Q Avenue du Champ de Manoeuvres<br>
+                    44470 Carquefou, Loire-Atlantique
+                </address>
+            </div>
+            <nav aria-label="Liens du pied de page">
+                <h2 class="pied__titre">Le site</h2>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="pages/formations.html">Formations</a></li>
+                    <li><a href="pages/vie-etudiante.html">Vie étudiante</a></li>
+                    <li><a href="pages/entreprises.html">Entreprises</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2 class="pied__titre">Site officiel</h2>
+                <ul>
+                    <li><a href="https://isen-ouest.fr/campus/nantes/">isen-ouest.fr</a></li>
+                    <li><a href="https://www.linkedin.com/company/isen-yncrea-ouest/">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/ISENOuest">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/ISEN.Ouest/">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="pied__mention">Projet étudiant : refonte non officielle du site de l'ISEN Nantes. Textes et images : isen-ouest.fr. <br> Maxence ROY - Julia MANOUKIAN - Louis LEMAIRE</p>
+    </footer>
+</body>
+</html>

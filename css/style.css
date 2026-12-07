@@ -1,0 +1,569 @@
+/* =====================================================
+   ISEN Nantes - feuille de style personnalisée
+   Chargée APRÈS Bootstrap pour pouvoir le surcharger.
+   Sommaire :
+   1. Variables          6. Chiffres clés (Grid)
+   2. Base et héritage   7. Campus et formations
+   3. Titres existants   8. Événements (Flexbox)
+   4. En-tête et menu    9. Vie étudiante et pied de page
+   5. Hero              10. Responsive (media queries)
+   ===================================================== */
+
+
+/* ---------- 1. Variables (cascade : définies une fois, réutilisées partout) ---------- */
+:root {
+    --rouge: #e30613;
+    --rouge-fonce: #b0000d;
+    --encre: #1c2230;
+    --foret: #1f4a3d;
+    --fond: #f4f6f6;
+    --blanc: #ffffff;
+    --gris: #4f5866;
+    --trait: rgba(28, 34, 48, 0.14);
+    --rayon: 6px;
+    --police-titre: "Bricolage Grotesque", "Segoe UI", sans-serif;
+    --police-texte: "Public Sans", "Segoe UI", sans-serif;
+}
+
+
+/* ---------- 2. Base et héritage ----------
+   Police, couleur et interligne sont posés sur body :
+   tous les descendants les héritent sans répétition. */
+body {
+    font-family: var(--police-texte);
+    color: var(--encre);
+    background-color: var(--fond);
+    line-height: 1.65;
+}
+
+h1, h2, h3 {                       /* sélecteur de groupe */
+    font-family: var(--police-titre);
+    line-height: 1.15;
+}
+
+img {                              /* sélecteur d'élément */
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--rouge-fonce);
+}
+
+a:hover {                          /* pseudo-classe */
+    color: var(--rouge);
+}
+
+a[href^="http"] {                  /* sélecteur d'attribut : liens externes */
+    text-underline-offset: 3px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--foret);
+    outline-offset: 3px;
+}
+
+p {
+    max-width: 68ch;               /* lignes lisibles (moins de 80 caractères) */
+}
+
+.lien-evitement {
+    position: absolute;
+    left: -9999px;
+}
+
+.lien-evitement:focus {
+    left: 1rem;
+    top: 1rem;
+    z-index: 100;
+    padding: 0.5rem 1rem;
+    background: var(--blanc);
+}
+
+
+/* ---------- 3. Titres existants (conservés) ---------- */
+.titredusite {
+    text-align: center;
+    color: #e30613;
+}
+
+.titrepage {
+    text-align: center;
+    color: #e30613;
+}
+
+.section .titrepage {              /* sélecteur descendant : plus précis que .titrepage seul */
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+    margin-bottom: 1rem;
+}
+
+
+/* ---------- 4. En-tête et menu ---------- */
+.entete {
+    background: var(--blanc);
+    border-bottom: 1px solid var(--trait);
+}
+
+.entete__interieur {
+    display: flex;                 /* Flexbox : logo à gauche, menu à droite */
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-block: 0.75rem;
+}
+
+.entete__nav {
+    flex: 1 1 auto;
+    min-width: 0;                  /* indispensable pour que nav-overflow puisse rétrécir */
+}
+
+.entete__nav .nav-overflow {
+    margin-left: auto;
+}
+
+.nav-pills {
+    --bs-nav-pills-link-active-bg: var(--rouge);
+    --bs-nav-pills-link-active-color: var(--blanc);
+    justify-content: flex-end;
+}
+
+.nav-pills .nav-link {
+    color: var(--encre);
+    font-weight: 600;
+}
+
+.nav-pills .nav-link:hover:not(.active) {
+    color: var(--rouge);
+}
+
+
+/* ---------- 5. Hero ---------- */
+.hero {
+    padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.hero__grille {
+    display: grid;                 /* CSS Grid : texte + image */
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: center;
+}
+
+.hero .titredusite {               /* surcharge ciblée de la règle de base : alignement à gauche */
+    text-align: left;
+    font-size: clamp(2.8rem, 7vw, 5rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.hero__accroche {
+    font-size: 1.2rem;
+    color: var(--gris);
+}
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.hero__image {
+    position: relative;
+    margin: 0;
+}
+
+.hero__image::before {             /* pseudo-élément : décalage rouge derrière la photo */
+    content: "";
+    position: absolute;
+    inset: 1.25rem -1.25rem -1.25rem 1.25rem;
+    background: var(--rouge);
+    border-radius: var(--rayon);
+}
+
+.hero__image img {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--rayon);
+}
+
+/* Boutons (en complément des classes Bootstrap .btn) */
+.btn-isen,
+.btn-contour,
+.btn-clair {
+    font-weight: 600;
+    border-radius: var(--rayon);
+    padding: 0.7rem 1.4rem;
+}
+
+.btn-isen,
+.btn-isen:focus {
+    background: var(--rouge);
+    border: 2px solid var(--rouge);
+    color: var(--blanc);
+}
+
+.btn-isen:hover {
+    background: var(--rouge-fonce);
+    border-color: var(--rouge-fonce);
+    color: var(--blanc);
+}
+
+.btn-contour,
+.btn-contour:focus {
+    background: transparent;
+    border: 2px solid var(--encre);
+    color: var(--encre);
+}
+
+.btn-contour:hover {
+    background: var(--encre);
+    border-color: var(--encre);
+    color: var(--blanc);
+}
+
+.btn-clair,
+.btn-clair:focus {
+    background: var(--blanc);
+    border: 2px solid var(--blanc);
+    color: var(--encre);
+}
+
+.btn-clair:hover {
+    background: transparent;
+    border-color: var(--blanc);
+    color: var(--blanc);
+}
+
+
+/* ---------- 6. Chiffres clés (CSS Grid) ---------- */
+.chiffres {
+    background: var(--foret);
+    color: var(--blanc);
+    padding-block: 3rem;
+}
+
+.chiffres__titre {
+    color: var(--blanc);
+    font-size: 1.5rem;
+    margin-bottom: 1.75rem;
+}
+
+.chiffres__liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.chiffres__liste li {
+    display: flex;
+    flex-direction: column;
+    padding-left: 1rem;
+    border-left: 3px solid var(--rouge);
+}
+
+.chiffres__liste strong {
+    font-family: var(--police-titre);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.1;
+}
+
+.chiffres__source {
+    margin: 1.75rem 0 0;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+
+/* ---------- 7. Campus et formations ---------- */
+.section {
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.section--alt {
+    background: var(--blanc);
+}
+
+.section .titrepage {
+    text-align: left;              /* sur le contenu des sections, titres alignés à gauche */
+}
+
+.section__intro {
+    color: var(--gris);
+    margin-bottom: 2rem;
+}
+
+.section__suite {
+    margin: 2rem 0 0;
+}
+
+.image-campus {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--rayon);
+}
+
+.equipements {
+    margin-block: 1.5rem;
+}
+
+.equipements .list-group-item {
+    background: transparent;
+    border-color: var(--trait);
+    padding-inline: 0;
+}
+
+.equipements .list-group-item:first-child {
+    border-top-color: var(--trait);
+}
+
+.adresse {
+    margin: 0;
+    padding-left: 1rem;
+    border-left: 3px solid var(--rouge);
+    color: var(--gris);
+}
+
+/* Cartes Bootstrap personnalisées */
+.carte-formation {
+    border: 1px solid var(--trait);
+    border-top: 4px solid var(--rouge);
+    border-radius: var(--rayon);
+    background: var(--fond);
+}
+
+.carte-formation .card-title {
+    margin: 0.9rem 0 0.5rem;
+    font-size: 1.35rem;
+}
+
+.carte-formation .card-footer {
+    background: transparent;
+    border-top: 1px solid var(--trait);
+    font-weight: 600;
+}
+
+.badge-isen {
+    background-color: var(--foret);
+    color: var(--blanc);
+    font-weight: 600;
+}
+
+
+/* ---------- 8. Événements (Flexbox) ---------- */
+.evenements {
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.evenement {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding-block: 1.25rem;
+    border-top: 1px solid var(--trait);
+}
+
+.evenement:last-child {
+    border-bottom: 1px solid var(--trait);
+}
+
+.evenement__date {
+    flex: 0 0 5rem;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--gris);
+}
+
+.evenement__date span {
+    display: block;
+    font-family: var(--police-titre);
+    font-size: 2.6rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--rouge);
+}
+
+.evenement__texte {
+    flex: 1 1 auto;
+}
+
+.evenement__texte h3 {
+    margin: 0.5rem 0 0.25rem;
+    font-size: 1.35rem;
+}
+
+.evenement__texte h3 a {
+    color: var(--encre);
+    text-decoration: none;
+}
+
+.evenement__texte h3 a:hover {
+    color: var(--rouge);
+    text-decoration: underline;
+}
+
+.evenement__texte p {
+    margin: 0;
+    color: var(--gris);
+}
+
+.evenement__image {
+    flex: 0 0 180px;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: var(--rayon);
+}
+
+
+/* ---------- 9. Vie étudiante et pied de page ---------- */
+.vie {
+    background: var(--rouge);
+    color: var(--blanc);
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.vie__grille {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: center;
+}
+
+.vie__image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: var(--rayon);
+}
+
+.vie h2 {
+    color: var(--blanc);
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+}
+
+.vie__texte > p {
+    margin-bottom: 1.5rem;
+}
+
+.pied {
+    background: var(--encre);
+    color: rgba(255, 255, 255, 0.85);
+    padding-top: 3rem;
+}
+
+.pied__grille {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.pied address {
+    margin: 1rem 0 0;
+}
+
+.pied__titre {
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+    color: var(--blanc);
+}
+
+.pied ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pied li + li {                    /* combinateur de frère adjacent */
+    margin-top: 0.4rem;
+}
+
+.pied a {
+    color: var(--blanc);
+}
+
+.pied a:hover {
+    color: #ff8a92;
+}
+
+.pied__mention {
+    max-width: none;
+    margin: 2.5rem 0 0;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+/* ---------- 10. Responsive (media queries) ----------
+   Approche : mise en page pensée ordinateur, puis ajustée
+   pour les tablettes et les smartphones. */
+
+/* Tablettes */
+@media (max-width: 991.98px) {
+    .hero__grille,
+    .vie__grille {
+        grid-template-columns: 1fr;
+    }
+
+    .hero__image::before {
+        inset: 1rem -0.5rem -1rem 0.5rem;
+    }
+
+    .image-campus {
+        aspect-ratio: 16 / 9;
+    }
+
+    .pied__grille {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .pied__grille > div:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .evenement__image {
+        flex-basis: 140px;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 575.98px) {
+    .entete__interieur {
+        gap: 0.75rem;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .evenement {
+        flex-wrap: wrap;
+    }
+
+    .evenement__date {
+        flex-basis: 4rem;
+    }
+
+    .evenement__texte {
+        flex-basis: calc(100% - 6rem);
+    }
+
+    .evenement__image {
+        flex-basis: 100%;
+    }
+
+    .pied__grille {
+        grid-template-columns: 1fr;
+    }
+}
