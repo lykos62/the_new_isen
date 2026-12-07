@@ -14,6 +14,8 @@ FORMATIONS :
 <------------------------------------------------------------------------------------->
 
 TECHNIQUES A UTILISER:
+
+
 • HTML5 : Structure HTML valide et balises sémantiques adaptées.
 
 • CSS3 : Au moins une feuille de style externe personnalisée.
