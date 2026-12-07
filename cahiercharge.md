@@ -12,6 +12,7 @@ FORMATIONS :
 
 
 <------------------------------------------------------------------------------------->
+
 TECHNIQUES A UTILISER:
 - HTML5 : Structure HTML valide et balises sémantiques adaptées.
 • CSS3 : Au moins une feuille de style externe personnalisée.
@@ -24,3 +25,4 @@ TECHNIQUES A UTILISER:
 • Bootstrap : Utilisation des containers et du système de grille.
 • Composants Bootstrap : Au moins trois composants différents.
 • Formulaires : Champs adaptés et labels associés
+yfvj,gdtjdtkvh
