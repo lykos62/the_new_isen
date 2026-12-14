@@ -7,6 +7,7 @@
    3. Titres existants   8. Événements (Flexbox)
    4. En-tête et menu    9. Vie étudiante et pied de page
    5. Hero              10. Responsive (media queries)
+   11. Iframe
    ===================================================== */
 
 
@@ -245,6 +246,29 @@ p {
     border-color: var(--blanc);
     color: var(--blanc);
 }
+
+.btn-group .btn-solid.theme-primary {
+  background-color: var(--fond);
+  color: var(--rouge);
+  border-color: var(--fond);
+}
+
+.btn-group .btn-solid.theme-primary:hover {
+  opacity: 0.85;
+}
+
+.chip.theme-danger {
+    --bs-chip-bg: var(--white);
+    --bs-chip-color: var(--rouge);
+    border: 2px solid var(--rouge);
+}
+
+.chip {
+    --bs-chip-bg: var(--white);
+    --bs-chip-color: var(--encre);
+    border: 2px solid var(--encre);
+}
+     
 
 
 /* ---------- 6. Chiffres clés (CSS Grid) ---------- */
@@ -612,4 +636,26 @@ p {
     .image-maps {
         width: 75%;
     }
+}
+
+/* IFrame */
+
+iframe {
+    display: grid;                 /* CSS Grid : texte + image */
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: center;
+    width: auto;
+    height: 75%;
+    border-radius: 4%;
+}
+
+.card {
+    background-color: var(--blanc);
+    color: var(--encre);
+}
+
+.videos {
+    width: 75%;
+    
 }
