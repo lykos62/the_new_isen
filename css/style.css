@@ -641,13 +641,12 @@ p {
 /* IFrame */
 
 iframe {
-    display: grid;                 /* CSS Grid : texte + image */
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: clamp(1.5rem, 4vw, 4rem);
-    align-items: center;
+    width: 100%;                /* CSS Grid : texte + image */
     width: auto;
     height: 75%;
+    aspect-ratio: 16 / 9;
     border-radius: 4%;
+    display: block;
 }
 
 .card {
@@ -656,6 +655,18 @@ iframe {
 }
 
 .videos {
-    width: 75%;
-    
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.list-group-item {
+    background-color: var(--blanc);
+    color: var(--encre);
+}
+
+.badge {
+    background-color: var(--rouge);
+    color: var(--blanc); 
 }
