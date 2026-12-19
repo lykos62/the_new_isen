@@ -670,3 +670,39 @@ iframe {
     background-color: var(--rouge);
     color: var(--blanc); 
 }
+.form-field {
+    background-color: var(--blanc);
+    color: var(--encre);
+     
+}
+
+.menu-item {
+    background-color: var(--rouge-fonce);
+    color: var(--blanc);
+}
+
+.combobox-value {
+    color: var(--blanc);
+}
+.form-control{
+    background-color: var(--foret);
+}
+
+input.fieldText{
+    color: var(--blanc);
+}
+.input {
+    color: var(--trait);
+}
+
+.form-label {
+    color: var(--encre);
+}
+
+.radio {
+    background-color: var(--rouge-fonce);
+}
+
+.form-text {
+    color: var(--rouge-fonce);
+}
