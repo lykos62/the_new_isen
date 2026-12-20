@@ -383,8 +383,6 @@ p {
     color: var(--gris);
 }
 
-
-/* Cartes Bootstrap personnalisées */
 .carte-formation {
     border: 1px solid var(--trait);
     border-top: 4px solid var(--rouge);
@@ -473,6 +471,7 @@ p {
 }
 
 .evenement__image {
+    width: 30%;
     flex: 0 0 180px;
     aspect-ratio: 3 / 2;
     object-fit: cover;
@@ -560,7 +559,174 @@ p {
 }
 
 
-/* ---------- 10. Responsive (media queries) ----------
+/* ---------- 10. Page Entreprises ---------- */
+.hero--entreprises .titredusite {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+}
+
+@keyframes entree {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .hero--entreprises .hero__texte,
+    .hero--entreprises .hero__image {
+        animation: entree 0.7s ease-out both;
+    }
+
+    .hero--entreprises .hero__image {
+        animation-delay: 0.15s;
+    }
+}
+
+.parcours {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.25rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.parcours li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 1.5rem;
+    background: var(--fond);
+    border: 1px solid var(--trait);
+    border-top: 4px solid var(--rouge);
+    border-radius: var(--rayon);
+}
+
+.parcours i {
+    margin-bottom: 0.5rem;
+    font-size: 1.9rem;
+    line-height: 1;
+    color: var(--rouge);
+}
+
+.parcours h3 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.parcours p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--gris);
+}
+
+.evenements-bloc {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: start;
+}
+
+.evenements-bloc .evenements {
+    margin-top: 0;
+}
+
+.evenements-bloc__appel {
+    margin-top: 1.5rem;
+    font-weight: 600;
+}
+
+.etiquettes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.etiquettes li {
+    padding: 0.3rem 0.9rem;
+    border: 2px solid var(--rouge);
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--rouge-fonce);
+}
+
+.soutien {
+    background: var(--encre);
+    color: var(--blanc);
+}
+
+.soutien__grille {
+    display: grid;
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: center;
+}
+
+.soutien .titrepage {
+    color: var(--blanc);
+}
+
+.soutien p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.soutien__texte p {
+    margin-bottom: 1.5rem;
+}
+
+.soutien__liste {
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.soutien__liste li {
+    padding-left: 1rem;
+    border-left: 3px solid var(--rouge);
+    font-family: var(--police-titre);
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.soutien__liste li + li {
+    margin-top: 1.25rem;
+}
+
+.appel {
+    background: var(--rouge);
+    color: var(--blanc);
+    padding-block: clamp(2.5rem, 6vw, 4rem);
+}
+
+.appel__interieur {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.appel h2 {
+    margin: 0 0 0.5rem;
+    color: var(--blanc);
+    font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+}
+
+.appel p {
+    margin: 0;
+}
+
+
+/* ---------- 11. Responsive (media queries) ---------- */
 
 /* Tablettes */
 @media (max-width: 991.98px) {
@@ -595,6 +761,11 @@ p {
 
     .image-maps {
         width: 75%;
+    }
+
+    .evenements-bloc,
+    .soutien__grille {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -705,4 +876,13 @@ input.fieldText{
 
 .form-text {
     color: var(--rouge-fonce);
+
+    .parcours li {
+        padding: 1.25rem;
+    }
+
+    .appel__interieur .btn {
+        width: 100%;
+        text-align: center;
+    }
 }

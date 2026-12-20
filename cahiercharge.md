@@ -233,7 +233,14 @@ Le framework devra notamment être utilisé pour :
 
 Le site ne devra cependant pas reposer exclusivement sur les classes et styles proposés par Bootstrap. Des règles CSS personnalisées devront être développées afin de construire une identité graphique propre au projet.
 
+Les polices utilisées : 
+- https://fonts.googleapis.com
+- https://fonts.gstatic.com
+- https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600&display=swap
+
 Le Bootstrap utilisé est le suivant (sous réserve de modification et d'ajout) : NAV-OVERFLOW : https://getbootstrap.com/docs/6.0/components/nav-overflow/
+Le JS : https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js
+Les icones sur la pages entreprises : https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
 Pour installer Bootstrap : https://getbootstrap.com/docs/6.0/getting-started/install/
 
 ### Responsive Design
