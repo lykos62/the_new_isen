@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Les quatre cycles post-bac de l'ISEN Nantes : Numérique, Généraliste, Business et SVT. Programmes, enseignements, vidéos et admission.">
     <title>Formations - ISEN Nantes</title>
-    <link rel="icon" href="/images/logo-isen.png" type="image/x-icon">
+    <link rel="icon" href="../images/logo-isen.png" type="image/x-icon">
     <!-- Polices -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +15,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -22,27 +23,27 @@
     <!-- ============ EN-TÊTE + NAVIGATION ============ -->
     <header class="entete">
         <div class="container entete__interieur">
-            <a class="entete__logo" href="/index.html">
-                <img src="/images/logo-isen.png" alt="ISEN Ouest" height="44">
+            <a class="entete__logo" href="../index.html">
+                <img src="../images/logo-isen.png" alt="ISEN Ouest" height="44">
             </a>
 
             <nav class="entete__nav" aria-label="Navigation principale">
                 <div class="nav-overflow" data-bs-toggle="nav-overflow">
                     <ul class="nav nav-pills">
                         <li class="nav-item">
-                            <a class="nav-link" href="/index.html">Accueil</a>
+                            <a class="nav-link" href="../index.html">Accueil</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="formations.html">Formations</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="/pages/vie-etudiante.html">Vie étudiante</a>
+                            <a class="nav-link" href="vie-etudiante.html">Vie étudiante</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="../pages/entreprises.html">Entreprises</a>
+                            <a class="nav-link" href="entreprises.html">Entreprises</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="../pages/contact.html">Contact</a>
+                            <a class="nav-link" href="contact.html">Contact</a>
                         </li>
                     </ul>
                 </div>
@@ -55,58 +56,466 @@
                 <h2 id="titre-formations" class="titrepage">Quatre cycles post-bac à Nantes</h2>
                 <p class="section__intro">Après le bac, on choisit un cycle, puis on se spécialise vers un domaine professionnel.</p>
 
-                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
-                    <div class="col">
-                        <article class="card carte-formation h-100">
+    <main id="contenu">
+
+        <!-- ============ TITRE ============ -->
+        <section class="hero hero--formations" aria-labelledby="titre-hero">
+            <div class="container">
+                <h1 id="titre-hero" class="titredusite">Devenir ingénieur après le bac</h1>
+                <p class="hero__accroche">Quatre cycles post-bac à Nantes. Après le bac, on choisit un cycle, puis on se spécialise vers un domaine professionnel.</p>
+            </div>
+        </section>
+
+        <!-- ============ FORMATIONS (cards Bootstrap + détails) ============ -->
+        <section id="formations" class="section formations" aria-labelledby="titre-formations">
+            <div class="container">
+                <h2 id="titre-formations" class="titrepage">Choisissez votre cycle</h2>
+                <p class="section__intro">Ouvrez « Détail de la formation » sur une carte pour voir le programme, les enseignements et les vidéos du cycle.</p>
+
+                <div class="row row-cols-1 row-cols-lg-2 g-4 align-items-start">
+                    <div class="col" id="cycle-numerique">
+                        <article class="card carte-formation h-100" aria-labelledby="titre-cycle-numerique">
+                            <img class="card-img-top formation__image" src="../images/img_cycle_numerique.jpg" alt="Illustration du cycle Numérique" loading="lazy">
                             <div class="card-body">
                                 <span class="badge badge-isen">Post-bac</span>
-                                <h3 class="card-title">Cycle Numérique</h3>
-                                <p class="card-text">Informatique, réseaux, données et intelligence artificielle. Aussi proposé à Brest, Paris, Rennes et Caen.</p>
+                                <h3 id="titre-cycle-numerique" class="card-title">Cycle Numérique</h3>
+                                <div class="formation__chips"><span class="chip theme-danger">Paris</span><span class="chip theme-danger">Brest</span><span class="chip theme-danger">Rennes</span><span class="chip theme-danger">Nantes</span><span class="chip theme-danger">Caen</span></div>
+                                <p class="card-text">Vous êtes passionné par la tech ? Vous pouvez choisir le cycle Numérique après le bac : informatique, réseaux, données et intelligence artificielle.</p>
+
+                                <details class="formation__detail">
+                                    <summary>Détail de la formation</summary>
+                                    <div class="formation__contenu">
+                                    <h4>Pourquoi cette formation ?</h4>
+                                    <p>Le cycle Numérique est une formation post-bac qui se déroule sur 5 ans.</p>
+                                    <p>Cette formation met un accent particulier sur les compétences en informatique. Dès le début, les étudiants suivent des cours d’algorithmique, de programmation en langage C, de développement web et de réseaux. Cela représente près de la moitié de leur formation. Elle est accessible à tous les types de profils.</p>
+                                    <p>Ce programme s’adresse aux passionnés de nouvelles technologies, qu’ils s’intéressent à des univers ludiques comme le jeu vidéo ou à des enjeux d’avenir tels que la cybersécurité.</p>
+                                    <p>Intégré au cursus ingénieur de l’ISEN, le cycle Numérique associe un tronc commun (mathématiques, physique, sciences de l’ingénieur, anglais et sciences humaines et sociales) à une spécialisation informatique poussée. Cette dominante se répartit entre la programmation et le développement d’applications (80 % des cours) et les systèmes et réseaux (20 %).</p>
+                                    <p>En 4e et 5e années, les étudiants peuvent approfondir leurs compétences dans les technologies numériques et accéder à différents domaines, comme les biotechnologies ou les usines connectées.</p>
+                                    <h4>Niveau d’admission</h4>
+                                    <div class="formation__chips"><span class="chip">Après un bac</span><span class="chip">Général</span><span class="chip">Technologique STI2D</span><span class="chip">Après ou pendant un bac +1</span><span class="chip">Après un BUT2</span><span class="chip">Après un BUT3</span></div>
+                                    <h4>Le programme</h4>
+                                    <img src="../images/prog-numerique.png" alt="Programmation du cycle Numérique" width="1000" height="1000" loading="lazy">
+                                    <div class="formation__option">
+                                        <p class="formation__legende">Détail des enseignements de 1ère année</p>
+                                        <ul class="list-group enseignements">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Mathématiques
+                                                <span class="badge">180h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Physique
+                                                <span class="badge">150h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Sciences de l’ingénieur
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Formation humaine et sociale
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Anglais
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Algorithmique - Python
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Culture numérique
+                                                <span class="badge">15h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Projet informatique
+                                                <span class="badge">30h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Algorithmique - C - Expert
+                                                <span class="badge">90h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Web Frontend
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Linux
+                                                <span class="badge">15h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Réseaux Cisco
+                                                <span class="badge">15h</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <h4>En vidéo</h4>
+                                    <div class="videos">
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/sLmeH05zGaQ" title="Présentation de la formation" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Présentation de la formation</figcaption>
+                                        </figure>
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/CXBTwBIHBdg" title="Témoignage d’Eliott, étudiant en 2e année du cycle Numérique" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Témoignage d’Eliott, étudiant en 2e année du cycle Numérique</figcaption>
+                                        </figure>
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/uOzy1PZH6gs" title="Projet étudiant de 4e année" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Projet étudiant de 4e année</figcaption>
+                                        </figure>
+                                    </div>
+                                    </div>
+                                </details>
                             </div>
-                            <div class="card-footer">
-                                <a href="../pages/cycle_numerique.html">Fiche de la formation</a>
+                            <div class="card-footer formation__actions">
+                                <a class="btn btn-contour" href="contact.html">Demander la brochure</a>
+                                <a class="btn btn-contour" href="../index.html#evenements">Portes ouvertes</a>
+                                <a class="btn btn-isen" href="contact.html">Admission</a>
                             </div>
                         </article>
                     </div>
-                    <div class="col">
-                        <article class="card carte-formation h-100">
+                    <div class="col" id="cycle-generaliste">
+                        <article class="card carte-formation h-100" aria-labelledby="titre-cycle-generaliste">
+                            <img class="card-img-top formation__image" src="https://isen-ouest.fr/wp-content/uploads/2024/10/16/generaliste-1760x1171.jpg" alt="Illustration du cycle Généraliste" loading="lazy">
                             <div class="card-body">
                                 <span class="badge badge-isen">Post-bac</span>
-                                <h3 class="card-title">Cycle Généraliste</h3>
-                                <p class="card-text">Sciences et mécanique pour garder toutes les portes ouvertes avant de choisir sa spécialité.</p>
+                                <h3 id="titre-cycle-generaliste" class="card-title">Cycle Généraliste</h3>
+                                <p class="card-text">Les sciences vous intéressent mais vous n’avez pas encore défini votre projet professionnel ? Intégrez une école d’ingénieurs après le bac et acquérez une solide formation scientifique avant de choisir votre orientation.</p>
+
+                                <details class="formation__detail">
+                                    <summary>Détail de la formation</summary>
+                                    <div class="formation__contenu">
+                                    <h4>Présentation de la formation</h4>
+                                    <p>En années 1 et 2, vous consolidez les fondamentaux scientifiques indispensables à la formation d’ingénieur : mathématiques, physique-chimie, sciences de l’ingénieur et numérique.</p>
+                                    <p>Pour personnaliser votre parcours, le cycle Généraliste propose deux options : Sciences ou Mécanique. Toutes deux reposent sur un même socle scientifique exigeant.</p>
+                                    <p>En année 3, vous rejoignez le tronc commun du cycle ingénieur de l’ISEN Ouest, avant de choisir librement votre domaine professionnel en année 4.</p>
+                                    <h4>Niveau d’admission</h4>
+                                    <div class="formation__chips"><span class="chip">Après un baccalauréat général</span><span class="chip">Après un Bac+1</span></div>
+                                    <h4>Programme prévisionnel</h4>
+                                    <div class="formation__option">
+                                        <h5>Option Sciences</h5>
+                                        <p>Vous aimez comprendre les phénomènes scientifiques, raisonner, expérimenter et aller plus loin dans la théorie ? Une place importante est accordée aux mathématiques et à la physique, mais aussi à la modélisation et à la démarche expérimentale.</p>
+                                        <img src="https://isen-ouest.fr/wp-content/uploads/2024/10/16/prog-generaliste-sciences.png" alt="Programme de l’option Sciences" loading="lazy">
+                                        <p class="formation__legende">Les matières spécifiques à l’option Sciences</p>
+                                        <ul class="list-group enseignements">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Mathématiques, approfondissement
+                                                <span class="badge">120 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Physique, approfondissement
+                                                <span class="badge">120 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Sciences de l’ingénieur
+                                                <span class="badge">90 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">TIPE Robotique
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="formation__option">
+                                        <h5>Option Mécanique</h5>
+                                        <p>Vous aimez comprendre comment fonctionnent les objets et les systèmes qui vous entourent ? L’option associe un enseignement exigeant en sciences fondamentales et en mécanique à l’apprentissage d’outils numériques : modélisation, simulation, conception assistée par ordinateur et fabrication additive. Elle ouvre vers la robotique, la mécatronique, l’automatisation ou la conception mécanique.</p>
+                                        <img src="https://isen-ouest.fr/wp-content/uploads/2024/10/16/prog-generaliste-mecanique.png" alt="Programme de l’option Mécanique" loading="lazy">
+                                        <p class="formation__legende">Les matières spécifiques à l’option Mécanique</p>
+                                        <ul class="list-group enseignements">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Mécanique
+                                                <span class="badge">240 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Sciences de l’ingénieur
+                                                <span class="badge">120 h</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <h4>3 ans pour choisir, 2 ans pour se spécialiser</h4>
+                                    <p>Le cycle Généraliste correspond aux 2 premières années des études d’ingénieur. À partir de la 4e année, vous pouvez vous orienter vers l’un des domaines professionnels proposés à l’ISEN Ouest en lien avec votre cycle, comme :</p>
+                                    <ul class="etiquettes" aria-label="Domaines professionnels possibles">
+                                        <li>Robotique – Usine du Futur</li>
+                                        <li>Énergie</li>
+                                        <li>Systèmes embarqués</li>
+                                        <li>Mobilité électrique</li>
+                                    </ul>
+                                    <p>Mais tous les choix restent possibles.</p>
+                                    <h4>En vidéo</h4>
+                                    <div class="videos">
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/gVwVGMOfwGU" title="Présentation du cycle Généraliste – Option Sciences" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Présentation du cycle Généraliste – Option Sciences</figcaption>
+                                        </figure>
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/6IVZFA-m8do" title="Présentation de l’option Mécanique" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Présentation de l’option Mécanique</figcaption>
+                                        </figure>
+                                    </div>
+                                    </div>
+                                </details>
                             </div>
-                            <div class="card-footer">
-                                <a href="https://isen-ouest.fr/formations/cycle-generaliste-sciences-mecanique/">Fiche de la formation</a>
+                            <div class="card-footer formation__actions">
+                                <a class="btn btn-contour" href="contact.html">Demander la brochure</a>
+                                <a class="btn btn-contour" href="../index.html#evenements">Portes ouvertes</a>
+                                <a class="btn btn-isen" href="contact.html">Admission</a>
                             </div>
                         </article>
                     </div>
-                    <div class="col">
-                        <article class="card carte-formation h-100">
+                    <div class="col" id="cycle-business">
+                        <article class="card carte-formation h-100" aria-labelledby="titre-cycle-business">
+                            <img class="card-img-top formation__image" src="https://isen-ouest.fr/wp-content/uploads/2024/10/16/business-1760x1171.jpg" alt="Illustration du cycle Business" loading="lazy">
                             <div class="card-body">
                                 <span class="badge badge-isen">Post-bac</span>
-                                <h3 class="card-title">Cycle Business</h3>
-                                <p class="card-text">Un parcours qui associe technologies et gestion de projets et d'affaires.</p>
+                                <h3 id="titre-cycle-business" class="card-title">Cycle Business</h3>
+                                <div class="formation__chips"><span class="chip theme-danger">Brest</span><span class="chip theme-danger">Nantes</span><span class="chip theme-danger">Caen</span></div>
+                                <p class="card-text">Le cycle Business prépare les futurs dirigeants et créateurs d’entreprises à comprendre et relever les défis économiques, technologiques, sociaux et culturels de la société numérique.</p>
+
+                                <details class="formation__detail">
+                                    <summary>Détail de la formation</summary>
+                                    <div class="formation__contenu">
+                                    <h4>Pourquoi cette formation ?</h4>
+                                    <p>Le cycle Business est une formation post-bac innovante, conçue pour les étudiants qui souhaitent se former à la gestion d’entreprise et à la création de startups dans un monde numérique en pleine mutation. En plus d’un enseignement approfondi en économie, les étudiants acquièrent des bases solides en mathématiques, sciences et technologies.</p>
+                                    <p>Ce programme se distingue par une approche pédagogique orientée vers l’innovation, avec des cours de co-design, de design thinking et des rencontres avec des experts du monde de l’entreprise. Les étudiants apprennent à manager une équipe, à innover et à créer de nouvelles solutions, pour allier compétences techniques et économiques.</p>
+                                    <h4>Niveau d’admission</h4>
+                                    <div class="formation__chips"><span class="chip">Après un bac</span><span class="chip">Général</span><span class="chip">Après ou pendant un bac +1</span></div>
+                                    <h4>Le programme</h4>
+                                    <img src="https://isen-ouest.fr/wp-content/uploads/2024/10/16/prog-business.png" alt="Programme du cycle Business" loading="lazy">
+                                    <div class="formation__option">
+                                        <p class="formation__legende">Détail des enseignements de 1ère année</p>
+                                        <ul class="list-group enseignements">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Mathématiques
+                                                <span class="badge">180h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Physique
+                                                <span class="badge">150h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Sciences de l’ingénieur
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Informatique
+                                                <span class="badge">105h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Formation humaine et sociale
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Anglais
+                                                <span class="badge">60h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Introduction to Economics
+                                                <span class="badge">30h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Leadership
+                                                <span class="badge">30h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Introduction to Marketing
+                                                <span class="badge">30h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Multiculturality
+                                                <span class="badge">30h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Theory of organisation
+                                                <span class="badge">30h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Introduction to entrepreneurship
+                                                <span class="badge">30h</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <h4>Un parcours en 3+2</h4>
+                                    <p>Le cycle Business correspond aux 3 premières années des études d’ingénieur. Ensuite, vous accédez, sans critère de classement, à un large choix de domaines professionnels proposés par l’ISEN dans l’Ouest de la France, comme :</p>
+                                    <ul class="etiquettes" aria-label="Domaines professionnels possibles">
+                                        <li>Ingénieur de projets et d’affaires</li>
+                                        <li>Finance</li>
+                                    </ul>
+                                    <p>Mais tous les choix restent possibles.</p>
+                                    <h4>En vidéo</h4>
+                                    <div class="videos">
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/scnoi_FyJzc" title="Présentation de la formation" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Présentation de la formation</figcaption>
+                                        </figure>
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/-qupw3zOn2M" title="Témoignage d’un étudiant" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Témoignage d’un étudiant</figcaption>
+                                        </figure>
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/6FXqEQkUbUU" title="Ingénieur de projet et d’affaire" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Ingénieur de projet et d’affaire</figcaption>
+                                        </figure>
+                                    </div>
+                                    </div>
+                                </details>
                             </div>
-                            <div class="card-footer">
-                                <a href="https://isen-ouest.fr/formations/cycle-business/">Fiche de la formation</a>
+                            <div class="card-footer formation__actions">
+                                <a class="btn btn-contour" href="contact.html">Demander la brochure</a>
+                                <a class="btn btn-contour" href="../index.html#evenements">Portes ouvertes</a>
+                                <a class="btn btn-isen" href="contact.html">Admission</a>
                             </div>
                         </article>
                     </div>
-                    <div class="col">
-                        <article class="card carte-formation h-100">
+                    <div class="col" id="cycle-svt">
+                        <article class="card carte-formation h-100" aria-labelledby="titre-cycle-svt">
+                            <img class="card-img-top formation__image" src="https://isen-ouest.fr/wp-content/uploads/2024/10/17/biologie-sante-1760x1175.jpg" alt="Illustration du cycle SVT" loading="lazy">
                             <div class="card-body">
                                 <span class="badge badge-isen">Post-bac</span>
-                                <h3 class="card-title">Cycle SVT</h3>
-                                <p class="card-text">Biologie, santé et environnement pour aborder les technologies du vivant.</p>
+                                <h3 id="titre-cycle-svt" class="card-title">Cycle SVT</h3>
+                                <div class="formation__chips"><span class="chip theme-danger">Brest</span><span class="chip theme-danger">Paris</span><span class="chip theme-danger">Nantes</span><span class="chip theme-danger">Caen</span></div>
+                                <p class="card-text">La biologie, la santé et l’environnement vous intéressent et vous aimez les sciences ? Entrez en école d’ingénieurs après le bac en abordant les sciences et les technologies à travers les grands enjeux du vivant.</p>
+
+                                <details class="formation__detail">
+                                    <summary>Détail de la formation</summary>
+                                    <div class="formation__contenu">
+                                    <h4>Présentation de la formation</h4>
+                                    <p>En années 1 et 2, vous suivez une formation scientifique incluant les sciences de la vie, sans renoncer aux fondamentaux indispensables à la formation d’ingénieur : mathématiques, physique, sciences de l’ingénieur et technologies numériques.</p>
+                                    <p>Pour personnaliser votre parcours, le cycle SVT propose deux options : Bio-Santé ou Environnement. Toutes deux reposent sur un même socle scientifique et technologique et montrent comment les sciences de l’ingénieur, le numérique et l’intelligence artificielle peuvent répondre aux enjeux de santé et d’environnement.</p>
+                                    <p>En année 3, vous rejoignez le tronc commun du cycle ingénieur de l’ISEN Ouest, avant de choisir librement votre domaine professionnel en année 4.</p>
+                                    <h4>Niveau d’admission</h4>
+                                    <div class="formation__chips"><span class="chip">Après un bac</span><span class="chip">Général</span><span class="chip">Après ou pendant un bac +1</span></div>
+                                    <h4>Programme prévisionnel</h4>
+                                    <img src="https://isen-ouest.fr/wp-content/uploads/2026/09/18/prog-svt.png" alt="Répartition des enseignements du cycle SVT" loading="lazy">
+                                    <div class="formation__option">
+                                        <h5>Option Bio-Santé</h5>
+                                        <p>Vous êtes passionné par la biologie et ses applications dans le domaine de la santé ? L’option approfondit la biologie cellulaire, la génétique, la physiologie et les neurosciences, et fait découvrir les technologies qui transforment la santé : imagerie médicale, bio-nanotechnologies, systèmes embarqués et intelligence artificielle.</p>
+                                        <p class="formation__legende">Les matières spécifiques à l’option Bio-Santé</p>
+                                        <ul class="list-group enseignements">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Biochimie structurale
+                                                <span class="badge">15 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Chimie
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Biochimie métabolique
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Génétique humaine
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Biologie cellulaire
+                                                <span class="badge">60 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Histologie
+                                                <span class="badge">15 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Microbiologie
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Anatomie humaine
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Physiologie humaine
+                                                <span class="badge">90 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Pharmacologie-Toxicologie
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="formation__option">
+                                        <h5>Option Environnement</h5>
+                                        <p>Vous souhaitez mieux comprendre les enjeux environnementaux et le développement durable ? L’option étudie les interactions entre le vivant, les activités humaines et leur environnement, ainsi que les technologies mobilisées face au changement climatique : villes intelligentes, agriculture connectée, gestion des ressources, observation environnementale.</p>
+                                        <p class="formation__legende">Les matières spécifiques à l’option Environnement</p>
+                                        <ul class="list-group enseignements">
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Changement climatique, causes physiques
+                                                <span class="badge">15 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Écologie générale
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Biologie cellulaire
+                                                <span class="badge">15 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Écologie appliquée
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Chimie
+                                                <span class="badge">60 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Ressources naturelles
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Systèmes d’information géographique
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Écotoxicologie
+                                                <span class="badge">15 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Changement climatique et sociétés
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Environnement et société
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Technologies pour l’environnement
+                                                <span class="badge">30 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Numérique et développement durable
+                                                <span class="badge">15 h</span>
+                                            </li>
+                                            <li class="list-group-item d-flex justify-content-between align-items-center">Projet environnement
+                                                <span class="badge">45 h</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <h4>3 ans pour choisir, 2 ans pour se spécialiser</h4>
+                                    <p>Le cycle SVT correspond aux 2 premières années des études d’ingénieur. Après la 3e année commune, vous pouvez vous orienter vers l’un des domaines professionnels proposés à l’ISEN Ouest en lien avec votre cycle, comme :</p>
+                                    <ul class="etiquettes" aria-label="Domaines professionnels possibles">
+                                        <li>Numérique, Environnement, Développement Durable</li>
+                                        <li>Technologies Médicales et de Santé</li>
+                                        <li>Agriculture et Numérique</li>
+                                        <li>Marine Technologies</li>
+                                    </ul>
+                                    <p>Mais tous les choix restent possibles.</p>
+                                    <h4>En vidéo</h4>
+                                    <div class="videos">
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/rv12nEmaI8A" title="Présentation de l’option Bio-Santé" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Présentation de l’option Bio-Santé</figcaption>
+                                        </figure>
+                                        <figure class="formation__video">
+                                            <iframe src="https://www.youtube.com/embed/Q-hH2WrtiLI" title="Présentation de l’option Environnement" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                            <figcaption>Présentation de l’option Environnement</figcaption>
+                                        </figure>
+                                    </div>
+                                    </div>
+                                </details>
                             </div>
-                            <div class="card-footer">
-                                <a href="https://isen-ouest.fr/formations/cycle-svt-bio-sante-environnement/">Fiche de la formation</a>
+                            <div class="card-footer formation__actions">
+                                <a class="btn btn-contour" href="contact.html">Demander la brochure</a>
+                                <a class="btn btn-contour" href="../index.html#evenements">Portes ouvertes</a>
+                                <a class="btn btn-isen" href="contact.html">Admission</a>
                             </div>
                         </article>
                     </div>
                 </div>
-
             </div>
         </section>
+
+        <!-- ============ APPEL À CONTACT ============ -->
+        <section class="appel" aria-labelledby="titre-appel">
+            <div class="container appel__interieur">
+                <div>
+                    <h2 id="titre-appel">Une question sur une formation ?</h2>
+                    <p>Programme, admission, portes ouvertes : écrivez-nous.</p>
+                </div>
+                <a class="btn btn-clair" href="contact.html">Nous contacter</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer class="pied">
+        <div class="container pied__grille">
+            <div>
+                <img src="../images/logo-isen.png" alt="Logo ISEN Ouest" height="40">
+                <address>
+                    33Q Avenue du Champ de Manoeuvres<br>
+                    44470 Carquefou, Loire-Atlantique
+                </address>
+            </div>
+            <nav aria-label="Liens du pied de page">
+                <h2 class="pied__titre">Le site</h2>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="#">Formations</a></li>
+                    <li><a href="vie-etudiante.html">Vie étudiante</a></li>
+                    <li><a href="entreprises.html">Entreprises</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2 class="pied__titre">Site officiel</h2>
+                <ul>
+                    <li><a href="https://isen-ouest.fr/campus/nantes/">isen-ouest.fr</a></li>
+                    <li><a href="https://www.linkedin.com/company/isen-yncrea-ouest/">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/ISENOuest">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/ISEN.Ouest/">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="pied__mention">Projet étudiant : refonte non officielle du site de l'ISEN Nantes. Textes et images : isen-ouest.fr. <br> Maxence ROY - Julia MANOUKIAN - Louis LEMAIRE</p>
+    </footer>
 </body>
 </html>

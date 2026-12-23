@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entreprises - ISEN Nantes</title>
-    <link rel="icon" href="/images/logo-isen.png" type="image/x-icon">
+    <meta name="description" content="Entreprises : recrutez un ingénieur ou un élève ingénieur de l'ISEN Nantes (projet, stage, alternance, emploi), participez à nos événements et soutenez l'école par la taxe d'apprentissage.">
+    <title>ISEN Nantes - Entreprises</title>
+    <link rel="icon" href="../images/logo-isen.png" type="image/x-icon">
+
     <!-- Polices -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +16,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 
-    <link rel="stylesheet" href="/css/style.css">
+    <!-- Bootstrap Icons (pictogrammes du recrutement) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -22,27 +27,27 @@
     <!-- ============ EN-TÊTE + NAVIGATION ============ -->
     <header class="entete">
         <div class="container entete__interieur">
-            <a class="entete__logo" href="/index.html">
-                <img src="/images/logo-isen.png" alt="ISEN Ouest" height="44">
+            <a class="entete__logo" href="../index.html">
+                <img src="../images/logo-isen.png" alt="ISEN Ouest" height="44">
             </a>
 
             <nav class="entete__nav" aria-label="Navigation principale">
                 <div class="nav-overflow" data-bs-toggle="nav-overflow">
                     <ul class="nav nav-pills">
                         <li class="nav-item">
-                            <a class="nav-link" href="/index.html">Accueil</a>
+                            <a class="nav-link" href="../index.html">Accueil</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link"  href="../pages/formations.html">Formations</a>
+                            <a class="nav-link"  href="formations.html">Formations</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link"  href="../pages/vie-etudiante.html">Vie étudiante</a>
+                            <a class="nav-link"  href="vie-etudiante.html">Vie étudiante</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="entreprises.html">Entreprises</a>
+                            <a class="nav-link active" aria-current="page" href="#">Entreprises</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="../pages/contact.html">Contact</a>
+                            <a class="nav-link" href="contact.html">Contact</a>
                         </li>
                     </ul>
                 </div>
@@ -50,5 +55,182 @@
         </div>
     </header>
 
+    <main id="contenu">
+
+        <!-- ============ HERO ============ -->
+        <section class="hero hero--entreprises" aria-labelledby="titre-hero">
+            <div class="container hero__grille">
+                <div class="hero__texte">
+                    <h1 id="titre-hero" class="titredusite">Recrutez les ingénieurs de demain</h1>
+                    <p class="hero__accroche">Projet, stage, alternance ou premier emploi : recrutez un élève ingénieur de l’ISEN à chaque étape de son cursus.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-isen" href="contact.html">Déposer une offre</a>
+                        <a class="btn btn-contour" href="#evenements">Voir nos événements</a>
+                    </div>
+                </div>
+                <figure class="hero__image">
+                    <img src="../images/immersion.jpg" alt="Bâtiments du campus de l’ISEN à Nantes" width="1760" height="1144">
+                </figure>
+            </div>
+        </section>
+
+        <!-- ============ CHIFFRES CLÉS (CSS Grid) ============ -->
+        <section class="chiffres" aria-labelledby="titre-chiffres">
+            <div class="container">
+                <h2 id="titre-chiffres" class="chiffres__titre">Pourquoi recruter un ingénieur ISEN ?</h2>
+                <ul class="chiffres__liste">
+                    <li><strong>93 %</strong> <span>embauchés 2 mois après la fin de leurs études</span></li>
+                    <li><strong>91 %</strong> <span>travaillent en région, hors Île-de-France</span></li>
+                    <li><strong>40 000 €</strong> <span>de salaire brut annuel un an après la sortie</span></li>
+                    <li><strong>9/10</strong> <span>recommanderaient l’ISEN à un ami ou à un recruteur</span></li>
+                </ul>
+                <p class="chiffres__source">Enquête de la Conférence des Grandes Écoles, promotion 2025, cinq mois après la diplomation.</p>
+            </div>
+        </section>
+
+        <!-- ============ RECRUTEMENT ============ -->
+        <section id="recruter" class="section section--alt" aria-labelledby="titre-recruter">
+            <div class="container">
+                <h2 id="titre-recruter" class="titrepage">Comment recruter un ingénieur ?</h2>
+                <p class="section__intro">Le recrutement d’un ingénieur ou d’un élève ingénieur peut être fait à plusieurs moments dans son cursus et selon différentes modalités.</p>
+
+                <ul class="parcours">
+                    <li>
+                        <i class="bi bi-lightbulb" aria-hidden="true"></i>
+                        <h3>Projet</h3>
+                        <p>4e année</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-briefcase" aria-hidden="true"></i>
+                        <h3>Stage</h3>
+                    </li>
+                    <li>
+                        <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                        <h3>Contrat de professionnalisation</h3>
+                        <p>5e année, en alternance</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
+                        <h3>Contrat d’apprentissage</h3>
+                        <p>Années 3, 4 et 5, en alternance</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-person-check" aria-hidden="true"></i>
+                        <h3>Emploi</h3>
+                    </li>
+                </ul>
+
+                <p class="section__suite">
+                    <a class="btn btn-isen" href="contact.html">Déposer une offre</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ============ ÉVÉNEMENTS (Grid + Flexbox) ============ -->
+        <section id="evenements" class="section" aria-labelledby="titre-evenements">
+            <div class="container evenements-bloc">
+                <div class="evenements-bloc__texte">
+                    <h2 id="titre-evenements" class="titrepage">Événements entreprises</h2>
+                    <p>Participez aux événements entreprises organisés par l’école ou proposez-nous le vôtre.</p>
+                    <ul class="etiquettes" aria-label="Formats d’événements">
+                        <li>Rencontres thématiques</li>
+                        <li>Job Dating</li>
+                        <li>Forum</li>
+                        <li>Sponsoring</li>
+                    </ul>
+                    <p class="evenements-bloc__appel">Ces journées sont les vôtres ! Pour continuer à le faire, nous avons besoin de vous !</p>
+                    <a class="btn btn-isen" href="#">Participer à nos événements</a>                                                                <!--Lien à compléter-->
+                </div>
+
+                <ul class="evenements">
+                    <li class="evenement">
+                        <div class="evenement__texte">
+                            <h3>100 Femmes – 100 Métiers</h3>
+                        </div>
+                    </li>
+                    <li class="evenement">
+                        <div class="evenement__texte">
+                            <h3>Entretiens Apprentissage</h3>
+                        </div>
+                    </li>
+                    <li class="evenement">
+                        <div class="evenement__texte">
+                            <h3>Rencontres Ingénieurs ISEN / Étudiants « Elles innovent pour le numérique »</h3>
+                        </div>
+                    </li>
+                    <li class="evenement">
+                        <div class="evenement__texte">
+                            <h3>Et d’autres rendez-vous</h3>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============ TAXE D'APPRENTISSAGE ============ -->
+        <section class="section soutien" aria-labelledby="titre-taxe">
+            <div class="container soutien__grille">
+                <div class="soutien__texte">
+                    <h2 id="titre-taxe" class="titrepage">Taxe d’apprentissage</h2>
+                    <p>Notre mission est de former les futurs ingénieurs de nos régions selon les plus hauts critères d’exigence, au plus près des besoins des entreprises. L’ISEN met tout en œuvre pour faciliter l’accès aux études d’ingénieur aux élèves méritants.</p>
+                    <a class="btn btn-clair" href="#">Soutenir l’ISEN</a>                                                                           <!--Lien à compléter-->
+                </div>
+                <div class="soutien__projets">
+                    <p>Ainsi, nous innovons sans cesse :</p>
+                    <ul class="soutien__liste">
+                        <li>Nouveaux cursus</li>
+                        <li>Nouveaux campus</li>
+                        <li>Bourses d’excellence</li>
+                        <li>Et bien d’autres projets</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ APPEL À CONTACT ============ -->
+        <section class="appel" aria-labelledby="titre-appel">
+            <div class="container appel__interieur">
+                <div>
+                    <h2 id="titre-appel">Un projet de recrutement ?</h2>
+                    <p>Stage, alternance ou emploi : dites-nous ce que vous cherchez.</p>
+                </div>
+                <a class="btn btn-clair" href="contact.html">Nous contacter</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer class="pied">
+        <div class="container pied__grille">
+            <div>
+                <img src="../images/logo-isen.png" alt="Logo ISEN Ouest" height="40"> 
+                <address>
+                    33Q Avenue du Champ de Manoeuvres<br>
+                    44470 Carquefou, Loire-Atlantique
+                </address>
+            </div>
+            <nav aria-label="Liens du pied de page">
+                <h2 class="pied__titre">Le site</h2>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="formations.html">Formations</a></li>
+                    <li><a href="vie-etudiante.html">Vie étudiante</a></li>
+                    <li><a href="#">Entreprises</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2 class="pied__titre">Site officiel</h2>
+                <ul>
+                    <li><a href="https://isen-ouest.fr/campus/nantes/">isen-ouest.fr</a></li>
+                    <li><a href="https://www.linkedin.com/company/isen-yncrea-ouest/">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/ISENOuest">YouTube</a></li>
+                    <li><a href="https://www.facebook.com/ISEN.Ouest/">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="pied__mention">Projet étudiant : refonte non officielle du site de l'ISEN Nantes. Textes et images : isen-ouest.fr. <br> Maxence ROY - Julia MANOUKIAN - Louis LEMAIRE</p>
+    </footer>
 </body>
 </html>
