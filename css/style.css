@@ -2,13 +2,12 @@
    ISEN Nantes - feuille de style
    Chargée APRÈS Bootstrap pour pouvoir le surcharger.
    Sommaire :
-   1. Variables              8. Événements (Flexbox)
-   2. Base et héritage       9. Vie étudiante et pied de page
-   3. Titres existants       10. Page Entreprises & contacts
-   4. En-tête et menu        11. Responsive (media queries)
-   5. Hero                   12. Iframe 
-   6. Chiffres clés (Grid)   13. Page Contact                  
-   7. Campus et formations   14. Page Formations
+   1. Variables          6. Chiffres clés (Grid)
+   2. Base et héritage   7. Campus et formations
+   3. Titres existants   8. Événements (Flexbox)
+   4. En-tête et menu    9. Vie étudiante et pied de page
+   5. Hero              10. Responsive (media queries)
+   11. Iframe
    ===================================================== */
 
 
@@ -267,12 +266,8 @@ p {
     --bs-chip-bg: var(--white);
     --bs-chip-color: var(--encre);
     border: 2px solid var(--encre);
-<<<<<<< HEAD
 }
      
-=======
-}   
->>>>>>> origin/main
 
 
 /* ---------- 6. Chiffres clés (CSS Grid) ---------- */
