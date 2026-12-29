@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ISEN Nantes - Vie étudiante</title>
+    <meta name="description" content="Vie étudiante à l'ISEN Nantes : le BDE, une vingtaine de clubs et d'associations, un campus de 9 hectares à Carquefou avec équipements sportifs, restaurant et logements partenaires.">
+    <title>Vie étudiante - ISEN Nantes</title>
     <link rel="icon" href="../images/logo-isen.png" type="image/x-icon">
     <!-- Polices -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +14,9 @@
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap Icons (pictogrammes) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
     <link rel="stylesheet" href="../css/style.css">
 </head>
@@ -33,7 +37,7 @@
                             <a class="nav-link" href="../index.html">Accueil</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link"  href="formations.html">Formations</a>
+                            <a class="nav-link" href="formations.html">Formations</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="#">Vie étudiante</a>
@@ -51,14 +55,174 @@
     </header>
 
     <main id="contenu">
-        <!-- Contenu de la page de la vie étudiante -->
+
+        <!-- ============ HERO ============ -->
+        <section class="hero hero--vie" aria-labelledby="titre-hero">
+            <div class="container hero__grille">
+                <div class="hero__texte">
+                    <h1 id="titre-hero" class="titredusite">La vie étudiante à Nantes</h1>
+                    <p class="hero__accroche">Une vingtaine de clubs et d’associations animent le campus : musique, sport, jeux vidéo, cuisine, électronique, environnement… Chacun trouve sa place.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-isen" href="#clubs">Découvrir les clubs</a>
+                        <a class="btn btn-contour" href="#campus">Le campus au quotidien</a>
+                    </div>
+                </div>
+                <figure class="hero__image">
+                    <img src="../images/bde.jpg" alt="Étudiants du BDE de l’ISEN Nantes">
+                </figure>
+            </div>
+        </section>
+
+        <!-- ============ CHIFFRES CLÉS (CSS Grid) ============ -->
+        <section class="chiffres" aria-labelledby="titre-chiffres">
+            <div class="container">
+                <h2 id="titre-chiffres" class="chiffres__titre">Le campus de Nantes en quelques chiffres</h2>
+                <ul class="chiffres__liste">
+                    <li><strong>+ 20</strong> <span>clubs et associations étudiantes</span></li>
+                    <li><strong>9 ha</strong> <span>de campus arboré à Carquefou, inauguré en 2021</span></li>
+                    <li><strong>40</strong> <span>chambres réservées dans des résidences partenaires</span></li>
+                    <li><strong>5e</strong> <span>ville étudiante de France en 2026 : Nantes</span></li>
+                </ul>
+                <p class="chiffres__source">Sources : isen-ouest.fr ; classement des villes étudiantes de L’Étudiant, 2026.</p>
+            </div>
+        </section>
+
+        <!-- ============ BDE ============ -->
+        <section id="bde" class="section section--alt" aria-labelledby="titre-bde">
+            <div class="container">
+                <h2 id="titre-bde" class="titrepage">Le BDE, au cœur de la vie du campus</h2>
+                <p class="section__intro">L’ISEN Ouest encourage la prise d’initiatives des étudiants au sein des clubs et associations de l’école, ainsi qu’à l’extérieur. Encadrés par les enseignants du département Formation Humaine, Économique et Sociale et évalués dans le cadre de ces enseignements, ils se préparent à prendre des responsabilités citoyennes, professionnelles et personnelles.</p>
+
+                <ul class="parcours">
+                    <li>
+                        <i class="bi bi-check2-square" aria-hidden="true"></i>
+                        <h3>Élu par tous</h3>
+                        <p>Le Bureau des Élèves est composé d’étudiants de toutes les promotions, élus chaque année en mai par l’ensemble des étudiants.</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-people" aria-hidden="true"></i>
+                        <h3>Au service des clubs</h3>
+                        <p>Il anime la vie étudiante de l’école en gérant les différents clubs.</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-lightbulb" aria-hidden="true"></i>
+                        <h3>Un coup de pouce aux projets</h3>
+                        <p>Il aide chaque étudiant qui souhaite monter un projet.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ============ CLUBS ET ASSOCIATIONS ============ -->
+        <section id="clubs" class="section" aria-labelledby="titre-clubs">
+            <div class="container">
+                <h2 id="titre-clubs" class="titrepage">Clubs et associations</h2>
+                <p class="section__intro">Les étudiants ont un choix varié pour s’adonner à leur passion ou en découvrir de nouvelles.</p>
+
+                <div class="clubs-groupe">
+                    <h3>Sport et bien-être</h3>
+                    <ul class="clubs">
+                        <li><strong>Bureau des Sports</strong> <span>Des activités sportives tout au long de l’année.</span></li>
+                        <li><strong>Vital'ISEN</strong> <span>Pour rester en forme toute l’année.</span></li>
+                        <li><strong>Pom Pom</strong> <span>L’équipe de pom-pom : apprendre à briller sur la piste de danse.</span></li>
+                        <li><strong>Sk-ISEN</strong> <span>À l’assaut des pistes enneigées.</span></li>
+                    </ul>
+                </div>
+
+                <div class="clubs-groupe">
+                    <h3>Technique et innovation</h3>
+                    <ul class="clubs">
+                        <li><strong>Appen'ISEN</strong> <span>Pour se perfectionner en informatique.</span></li>
+                        <li><strong>Modélec</strong> <span>Électronique et robotique, en lice pour la Coupe de France de robotique.</span></li>
+                        <li><strong>Mecan’ISEN</strong> <span>Pour apprendre la mécanique.</span></li>
+                        <li><strong>Green Project</strong> <span>Des projets en lien avec l’environnement.</span></li>
+                    </ul>
+                </div>
+
+                <div class="clubs-groupe">
+                    <h3>Culture et loisirs</h3>
+                    <ul class="clubs">
+                        <li><strong>Gaming ISEN</strong> <span>Des événements jeux vidéo et e-sport.</span></li>
+                        <li><strong>ISEN’tertainment</strong> <span>À la découverte de nouveaux jeux de société.</span></li>
+                        <li><strong>Club Japi</strong> <span>Pour faire aimer la culture japonaise.</span></li>
+                        <li><strong>Rap’ISEN</strong> <span>Les nouveautés du rap.</span></li>
+                        <li><strong>On Shot</strong> <span>Les moments forts de la vie étudiante en photos.</span></li>
+                        <li><strong>SapologISEN</strong> <span>La personnalisation de vêtements.</span></li>
+                        <li><strong>Le Comptoir</strong> <span>Des plats et des boissons faits maison.</span></li>
+                    </ul>
+                </div>
+
+                <div class="clubs-groupe">
+                    <h3>Événements, réseau et entraide</h3>
+                    <ul class="clubs">
+                        <li><strong>Bureau de l’Intégration</strong> <span>Un week-end d’intégration mémorable.</span></li>
+                        <li><strong>Club Gala</strong> <span>Un gala annuel dont on se souvient.</span></li>
+                        <li><strong>Créalink</strong> <span>Un réseau qui grandit grâce à des événements avec les entreprises.</span></li>
+                        <li><strong>Team Event</strong> <span>La promotion de l’école et l’équipe d’ambassadeurs.</span></li>
+                        <li><strong>IS’ENtraide</strong> <span>Du soutien scolaire pour éviter les rattrapages.</span></li>
+                    </ul>
+                </div>
+
+                <p class="section__suite">
+                    <a class="btn btn-contour" href="https://isen-ouest.fr/nos-campus/la-vie-etudiante-nantaise/">Voir les clubs sur le site officiel</a>
+                   <br> Listes des clubs et associations de 2025, susceptibles d’évoluer chaque année.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============ LE CAMPUS AU QUOTIDIEN ============ -->
+        <section id="campus" class="section section--alt" aria-labelledby="titre-campus">
+            <div class="container">
+                <h2 id="titre-campus" class="titrepage">Un campus pensé pour les étudiants</h2>
+                <p class="section__intro">Inauguré en 2021 à Carquefou, le campus propose des infrastructures modernes, conçues dans un souci de durabilité, à deux pas de Nantes et de l’océan.</p>
+
+                <ul class="parcours">
+                    <li>
+                        <i class="bi bi-laptop" aria-hidden="true"></i>
+                        <h3>Étudier</h3>
+                        <p>Amphithéâtre connecté, laboratoires spécialisés et espaces collaboratifs.</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-trophy" aria-hidden="true"></i>
+                        <h3>Faire du sport</h3>
+                        <p>Gymnase, terrain extérieur, city stade et espace de street workout.</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-cup-hot" aria-hidden="true"></i>
+                        <h3>Se restaurer</h3>
+                        <p>Un restaurant universitaire directement sur le campus.</p>
+                    </li>
+                    <li>
+                        <i class="bi bi-house-door" aria-hidden="true"></i>
+                        <h3>Se loger</h3>
+                        <p>Des résidences universitaires partenaires à proximité, dont 40 chambres réservées.</p>
+                    </li>
+                </ul>
+
+                <p class="section__suite">
+                    <a class="btn btn-contour" href="https://isen-ouest.fr/infos-pratiques/se-loger-pres-de-l-isen-de-nantes/">Résidences partenaires</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ============ APPEL : VENIR VISITER ============ -->
+        <section class="appel" aria-labelledby="titre-appel">
+            <div class="container appel__interieur">
+                <div>
+                    <h2 id="titre-appel">Envie de découvrir le campus ?</h2>
+                    <p>Venez rencontrer les étudiants et visiter les lieux lors des prochaines portes ouvertes.</p>
+                </div>
+                <a class="btn btn-clair" href="../index.html#evenements">Voir les portes ouvertes</a>
+            </div>
+        </section>
+
     </main>
 
     <!-- ============ PIED DE PAGE ============ -->
     <footer class="pied">
         <div class="container pied__grille">
             <div>
-                <img src="../images/logo-isen.png" alt="Logo ISEN Ouest" height="40"> 
+                <img src="../images/logo-isen.png" alt="Logo ISEN Ouest" height="40">
                 <address>
                     33Q Avenue du Champ de Manoeuvres<br>
                     44470 Carquefou, Loire-Atlantique
@@ -86,6 +250,5 @@
         </div>
         <p class="pied__mention">Projet étudiant : refonte non officielle du site de l'ISEN Nantes. Textes et images : isen-ouest.fr. <br> Maxence ROY - Julia MANOUKIAN - Louis LEMAIRE</p>
     </footer>
-
 </body>
 </html>
