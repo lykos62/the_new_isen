@@ -1238,3 +1238,46 @@ iframe {
     padding: 0.5rem 1rem;
     font-size: 0.95rem;
 }
+
+/* ---------- 15. Page Vie étudiante ---------- */
+
+.clubs-groupe + .clubs-groupe {
+    margin-top: 2.5rem;
+}
+
+.clubs-groupe h3 {
+    margin: 0 0 1rem;
+    padding-left: 0.75rem;
+    border-left: 3px solid var(--rouge);
+    font-size: 1.35rem;
+}
+
+.clubs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.clubs li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1.1rem 1.25rem;
+    background: var(--blanc);
+    border: 1px solid var(--trait);
+    border-radius: var(--rayon);
+}
+
+.clubs strong {
+    font-family: var(--police-titre);
+    font-size: 1.15rem;
+    line-height: 1.2;
+}
+
+.clubs span {
+    font-size: 0.95rem;
+    color: var(--gris);
+}
