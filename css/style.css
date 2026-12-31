@@ -770,11 +770,26 @@ p {
     }
 
     .contact__grille {
-        grid-template-columns: 1fr;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "infos"
+            "formulaire";
+        gap: 2rem;
+        width: 100%;
     }
 
     .contact__infos {
+        grid-area: infos;
         position: static;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .carte-contact {
+        grid-area: formulaire;
+        width: 100%;
+        min-width: 0;
     }
 }
 
@@ -1280,4 +1295,48 @@ iframe {
 .clubs span {
     font-size: 0.95rem;
     color: var(--gris);
+}
+
+/* ---------- Correction responsive page Contact ---------- */
+
+@media (max-width: 991.98px) {
+
+    .contact__grille {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+        width: 100%;
+    }
+
+    .contact__infos {
+        position: static;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .carte-contact {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+/* Ajustements supplémentaires pour téléphone */
+@media (max-width: 575.98px) {
+
+    .contact__grille,
+    .contact__infos,
+    .carte-contact {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .champs-duo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .carte-contact .card-body {
+        padding: 1.25rem;
+    }
+
 }
